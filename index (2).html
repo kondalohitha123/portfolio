@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>K. Lohitha | Generative AI and Python developer</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f3f7f6;--ink:#102f33;--mute:#4a6366;--line:#c7d8d6;--hero:#0f4c4f;--on:#f3f7f6;--pop:#ffc43d;--link:#0b6b70}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0c2023;--ink:#e6f1ef;--mute:#9fbab9;--line:#27474a;--hero:#14383b;--link:#72d3d0}}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif}
+.w{max-width:62rem;margin:auto;padding:0 1.25rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+a{color:var(--link);font-weight:600}
+a:focus-visible{outline:3px solid var(--pop);outline-offset:3px}
+header{background:var(--hero);color:var(--on);padding:1.25rem 0 4rem}
+header a{color:var(--on)}
+nav{display:flex;flex-wrap:wrap;gap:1.25rem;justify-content:flex-end;margin-bottom:3.5rem}
+h1{font-size:clamp(3rem,11vw,6.5rem);font-weight:800}
+header p{max-width:36rem;font-size:1.2rem;margin:1rem 0 1.75rem}
+.btn{display:inline-block;padding:.65rem 1.2rem;border:2px solid var(--pop);border-radius:6px;margin:0 .5rem .5rem 0;text-decoration:none}
+header .fill{background:var(--pop);color:#102f33}
+section{display:grid;grid-template-columns:12rem 1fr;gap:2rem;padding:3.5rem 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.7rem}
+h3{font-size:1.35rem;margin-bottom:.3rem}
+article{margin-bottom:2.5rem}
+article:last-child{margin:0}
+small{display:block;color:var(--mute);font-size:.95rem;margin:.4rem 0}
+article a{margin-right:1.25rem}
+dt{font-weight:600}dd{color:var(--mute);margin-bottom:1rem}
+footer{padding:3rem 0}
+footer a{display:inline-block;margin:0 1.25rem .5rem 0}
+@media(max-width:44rem){section{grid-template-columns:1fr;gap:1.25rem}nav{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<header><div class="w">
+<nav><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+<h1>K. Lohitha</h1>
+<p>I build LLM-powered applications in Python, from a fully local document assistant to a tool that turns voice memos into action items. I’m looking for a Generative AI or software development internship or entry-level role.</p>
+<a class="btn fill" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&fs=1&to=lohithakonda741@gmail.com">Email me</a>
+<a class="btn" href="resume.pdf" download>Download resume</a>
+<a class="btn" href="https://github.com/kondalohitha123">View GitHub</a>
+</div></header>
+<main class="w">
+<section id="projects"><h2>Projects</h2><div>
+<article><h3>DocuMind: Local RAG Assistant</h3>
+<p>Answers questions over your documents using Llama 3.2 and MiniLM embeddings on your own machine, with no API cost. I wrote the chunking, cosine-similarity retrieval and grounded prompting in Python. SHA-256 hashing means only new chunks get embedded.</p>
+<small>Python, Streamlit, Ollama, RAG</small>
+<a href="https://github.com/kondalohitha123/rag-cost-efficient">Code</a></article>
+<article><h3>VoiceNotes AI</h3>
+<p>Turns voice memos into a short summary and a list of action items. Audio is transcribed locally, then Gemini extracts the tasks, shown beside the raw transcript.</p>
+<small>Python, Streamlit, faster-whisper, Gemini API</small>
+<a href="https://github.com/kondalohitha123/voicenotes-ai">Code</a></article>
+<article><h3>AI Content Generator</h3>
+<p>Creates ready-to-post social media content from a topic, tone and requirements, using structured prompt templates.</p>
+<small>Python, Streamlit, LLM API</small>
+<a href="https://ai-content-generator-qc6aj4jetc7ktedcrtfjgu.streamlit.app">Live demo</a><a href="https://github.com/kondalohitha123/ai-content-generator">Code</a></article>
+<article><h3>EcoScan AI</h3>
+<p>Classifies fruits and vegetables as fresh or spoiled in real time, to make freshness checks quick and reduce food waste.</p>
+<small>Python, Streamlit, machine learning</small>
+<a href="https://ecoscan-fresh-l6equ7yytuxfmmpnjflcvf8.streamlit.app">Live demo</a><a href="https://github.com/kondalohitha123/ecoscan-fresh">Code</a></article>
+<article><h3>JalRakshak</h3>
+<p>A responsive AI web solution for water conservation and pollution response, built and presented at the NxtWave IDEA2IMPACT Offline Hackathon 2026.</p>
+<small>HTML, CSS, JavaScript, AI</small>
+<a href="https://jalrakshak-seven.vercel.app">Live demo</a></article>
+</div></section>
+<section id="skills"><h2>Skills</h2><dl>
+<dt>Generative AI</dt><dd>LLM API integration, Ollama, prompt engineering, RAG, embeddings, vector search, speech-to-text</dd>
+<dt>Languages and web</dt><dd>Python, JavaScript, SQL, HTML, CSS, Bootstrap, Node.js, REST APIs, Streamlit</dd>
+<dt>Foundations</dt><dd>Data structures and algorithms, object-oriented programming, DBMS</dd>
+<dt>Tools</dt><dd>Git, GitHub, VS Code, Kaggle, Vercel, Streamlit Community Cloud</dd>
+</dl></section>
+<section id="education"><h2>Education</h2><div>
+<article><h3>ACE Engineering College, Hyderabad</h3><p>B.E. in Electronics and Communication Engineering, 2024 to 2028. CGPA 8.53.</p></article>
+<article><h3>SR Junior College</h3><p>Intermediate (MPC), 2022 to 2024. 91%.</p></article>
+<article><h3>Certifications</h3><p>Programming Foundations with Python, Introduction to Databases, Build Your Dynamic Web Application, Build Your Own Responsive Website, Build Your Own Static Website, Responsive Web Design.</p></article>
+</div></section>
+</main>
+<footer class="w" id="contact"><h2>Get in touch</h2>
+<p><a href="mailto:lohithakonda741@gmail.com">lohithakonda741@gmail.com</a></p>
+<a href="https://linkedin.com/in/lohitha-konda-34939833b">LinkedIn</a><a href="https://github.com/kondalohitha123">GitHub</a><a href="https://leetcode.com/u/LOHITHA_KONDA/">LeetCode</a><a href="https://codechef.com/users/lohitha_konda">CodeChef</a><a href="https://codeforces.com/profile/kondalohitha">Codeforces</a><a href="https://hackerrank.com/profile/lohithakonda741">HackerRank</a>
+</footer>
+</body>
+</html>
